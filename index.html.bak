@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FCUP</title>
+</head>
+
+<body>
+    <div class="schedule-head">
+        <ul class="s-head-card-list">
+            <li>
+                <h3>Previo</h3>
+                <a href="round01.html">
+                    <h5>Round #</h5>
+                    <h3>Pista</h3>
+                    <h4>Fecha, Mes</h4>
+                </a>
+            </li>
+            <li>
+                <h3>Siguiente</h3>
+                <a href="round02.html">
+                    <h5>Round #</h5>
+                    <h3>Pista</h3>
+                    <h4>Fecha, Mes</h4>
+                </a>
+            </li>
+            <li>
+                <h3>Próximo</h3>
+                <a href="round03.html">
+                    <h5>Round #</h5>
+                    <h3>Pista</h3>
+                    <h4>Fecha, Mes</h4>
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <div class="schedule-main">
+        <div class="schedule-content-grid">
+
+            <ul class="col-right">
+                <li>
+                    <a href="round#.html">
+                        <h5>Round#</h5>
+                        <h3>Pista</h3>
+                        <h4>Descripción</h4>
+                        <h5>Fecha/Mes</h5>
+                        <img class="iconpista">
+                    </a>
+                </li>
+            </ul>
+
+            <ul class="col-left">
+                <li>
+                    <a href="round#.html">
+                        <h5>Round#</h5>
+                        <h3>Pista</h3>
+                        <h4>Descripción</h4>
+                        <h5>Fecha/Mes</h5>
+                    </a>
+                </li>
+            </ul>
+
+        </div>
+    </div>
+</body>
+
+</html>
